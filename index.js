@@ -1,2 +1,2 @@
 console.log("hello")
-console.log("good bye dear friend")
+console.log("good bye de")
