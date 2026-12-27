@@ -1,3 +1,3 @@
-const seyHello = () => "hello you";
+const seyHello = () => "hello my friend";
 console.log(seyHello())
 
